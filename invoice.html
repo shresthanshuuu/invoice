@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice</title>
+    <link rel="stylesheet" href="invoice.css">
+    <link rel="shortcut icon" href="logoDark.png" type="image/x-icon">
+</head>
+
+<body>
+    <div class="header">
+        <div class="left">
+            <img src="logoDark.png" alt="logo">
+        </div>
+        <div class="right">
+            <h1>Invoice</h1>
+        </div>
+    </div>
+
+    <div class="details">
+        <div id="customerName">
+            <p>Bill To: </p>
+        </div>
+        <div id="customerAddress">
+            <pre>Address: </pre>
+        </div>
+        <div id="phoneNumber">
+            <p>Phone Number: </p>
+        </div>
+        <div id="payMethod">
+            <p>Payment Method: </p>
+        </div>
+    </div>
+
+    <div class="items">
+        <table class="items-table" id="table">
+            <thead>
+                <tr>
+                    <th>Item Descripiton</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Total Price</th>
+                </tr>
+            </thead>
+            <tbody id="table-body">
+            </tbody>
+        </table>
+
+        <div class="totalPrice">
+            <div class="pricebox" id="totalPrice">
+                <p>TOTAL: </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="dates">
+        <div id="orderDate">
+            <p>Order Date: </p>
+        </div>
+        <div id="deliveryDate">
+            <p>Delivery Date: </p>
+        </div>
+    </div>
+
+    <div class="footer">
+        <h1>Thank You</h1>
+        <div class="decor"></div>
+    </div>
+</body>
+<script src="invoice.js"></script>
+
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Invoice Generator</title>
+    <link rel="shortcut icon" href="logoDark.png" type="image/x-icon">
+</head>
+
+<body>
+    <div class="appbar">
+        <h1 class="heading">Nexsus Invoice Generator</h1>
+    </div>
+    <div class="formDiv">
+        <form id="invoiceForm">
+            <input name="customerName" placeholder="Customer Name" autocomplete="off" required>
+            <textarea name="customerAddress" placeholder="Customer Address" rows="4" required></textarea>
+            <input name="phoneNumber" type="tel" pattern="[0-9]{10}" placeholder="Phone Number" autocomplete="off" required>
+            <select name="paymentMethod" id="paymentMethod" required>
+                <option value="" disabled selected>Select payment method</option>
+                <option value="cash">Cash</option>
+                <option value="upi">UPI</option>
+                <option value="cod">Cash On Delivery</option>
+            </select>
+            <div class="order-date">
+                <label for="orderDate">Order Date</label>
+                <input name="orderDate" type="date" autocomplete="off" required>
+            </div>
+
+            <div class="items">
+                <table name="items" class="items-table" id="table">
+                    <thead>
+                        <tr>
+                            <th></th>
+                            <th>Item</th>
+                            <th>Price</th>
+                            <th>Quantity</th>
+                            <th>Total Price</th>
+                        </tr>
+                    </thead>
+                    <tbody id="table-body">
+                        <tr id="0">
+                            <td><img src="minus.png" alt="" class="remove" id="remove-btn" onclick="removeItemRow('0')"></td>
+                            <td><input name="itemName" autocomplete="off" required></td>
+                            <td><input name="itemPrice" autocomplete="off" required></td>
+                            <td><input name="itemQuantity" autocomplete="off" required></td>
+                            <td><input name="itemTPrice" autocomplete="off" required></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <button type="button" class="add" onclick="addItemRow()">
+                    <img src="add.png" alt="add" id="add-btn">
+                </button>
+            </div>
+            <div class="buttons">
+                <button type="submit" class="createBtn">Create</button>
+                <button type="reset" class="clearBtn">Clear</button>
+            </div>
+
+        </form>
+    </div>
+</body>
+<script src="index.js"></script>
+
+</html>
