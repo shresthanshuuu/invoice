@@ -1,0 +1,103 @@
+body {
+    background-color: #191919;
+    user-select: none;  
+}
+
+.appbar {
+    font-family: "Arial";
+    padding: 20px 0;
+    margin: 40px 21px;
+    margin-top: 0;
+    border-bottom: 1px solid #DABB21;
+
+    h1 {
+        margin: 0;
+        margin-left: 40px;
+        color: #DABB21;
+    }
+}
+
+.formDiv {
+    display: flex;
+    justify-content: center;
+
+    #invoiceForm {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+        width: 30%;
+
+        input,
+        textarea {
+            background-color: #272727;
+            padding: 10px;
+            resize: none;
+            height: 40px;
+            border-radius: 20px;
+            border: none;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            color: #DABB21;
+            font-size: 20px;
+        }
+
+        textarea{
+            height: 80px;
+        }
+
+        label{
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            font-weight: 700;
+            color: #DABB21;
+        }
+
+        select {
+            width: 100%;
+            padding: 10px;
+            background-color: #272727;
+            color: #DABB21;
+            border: 1px solid #DABB2171;
+            height: 60px;
+            font-size: 17px;
+            border-radius: 20px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        input::placeholder,
+        textarea::placeholder {
+            padding-top: 10px;
+            color: #DABB2171;
+            font-size: 15px;
+        }
+
+        input:focus,
+        textarea:focus {
+            outline: none;
+        }
+
+        .order-date{
+            
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+
+            button {
+                width: 150px;
+                height: 40px;
+                border-radius: 100px;
+                border: none;
+                cursor: pointer;
+            }
+
+            .createBtn {
+                background-color: #DABB21;
+            }
+
+            .clearBtn {
+                background-color: #A1A1A1;
+            }
+        }
+    }
+}

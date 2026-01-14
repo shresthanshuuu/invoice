@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Invoice Generator</title>
+</head>
+
+<body>
+    <div class="appbar">
+        <h1 class="heading">Nexsus Invoice Generator</h1>
+    </div>
+    <div class="formDiv">
+        <form id="invoiceForm">
+            <input name="customerName" placeholder="Customer Name" autocomplete="off">
+            <textarea name="address" placeholder="Customer Address" rows="4"></textarea>
+            <input name="phoneNumber" type="tel" pattern="[0-9]{10}" placeholder="Phone Number" autocomplete="off">
+            <select name="paymentMethod" id="paymentMethod">
+                <option value="" disabled selected>Select payment method</option>
+                <option value="cash">Cash</option>
+                <option value="upi">UPI</option>
+                <option value="cod">Cash On Delivery</option>
+            </select>
+            <div class="order-date">
+                <label for="orderDate">Order Date</label>
+                <input name="orderDate" type="date" autocomplete="off">
+            </div>
+            <div class="buttons">
+                <button type="button" class="createBtn" onclick="getFormData()">Create</button>
+                <button type="reset" class="clearBtn">Clear</button>
+            </div>
+        </form>
+    </div>
+</body>
+<script src="index.js"></script>
+
+</html>
