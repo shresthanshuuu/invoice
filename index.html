@@ -6,7 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="index.css">
     <title>Invoice Generator</title>
+<<<<<<< HEAD
     <link rel="shortcut icon" href="logoDark.png" type="image/x-icon">
+=======
+>>>>>>> b6defb707350aef8fa2e74d86efb50172c611e9e
 </head>
 
 <body>
@@ -15,10 +18,17 @@
     </div>
     <div class="formDiv">
         <form id="invoiceForm">
+<<<<<<< HEAD
             <input name="customerName" placeholder="Customer Name" autocomplete="off" required>
             <textarea name="customerAddress" placeholder="Customer Address" rows="4" required></textarea>
             <input name="phoneNumber" type="tel" pattern="[0-9]{10}" placeholder="Phone Number" autocomplete="off" required>
             <select name="paymentMethod" id="paymentMethod" required>
+=======
+            <input name="customerName" placeholder="Customer Name" autocomplete="off">
+            <textarea name="address" placeholder="Customer Address" rows="4"></textarea>
+            <input name="phoneNumber" type="tel" pattern="[0-9]{10}" placeholder="Phone Number" autocomplete="off">
+            <select name="paymentMethod" id="paymentMethod">
+>>>>>>> b6defb707350aef8fa2e74d86efb50172c611e9e
                 <option value="" disabled selected>Select payment method</option>
                 <option value="cash">Cash</option>
                 <option value="upi">UPI</option>
@@ -26,6 +36,7 @@
             </select>
             <div class="order-date">
                 <label for="orderDate">Order Date</label>
+<<<<<<< HEAD
                 <input name="orderDate" type="date" autocomplete="off" required>
             </div>
 
@@ -59,6 +70,14 @@
                 <button type="reset" class="clearBtn">Clear</button>
             </div>
 
+=======
+                <input name="orderDate" type="date" autocomplete="off">
+            </div>
+            <div class="buttons">
+                <button type="button" class="createBtn" onclick="getFormData()">Create</button>
+                <button type="reset" class="clearBtn">Clear</button>
+            </div>
+>>>>>>> b6defb707350aef8fa2e74d86efb50172c611e9e
         </form>
     </div>
 </body>

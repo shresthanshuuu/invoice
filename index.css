@@ -1,10 +1,14 @@
 body {
     background-color: #191919;
+<<<<<<< HEAD
     user-select: none;
 }
 
 button{
     cursor: pointer;
+=======
+    user-select: none;  
+>>>>>>> b6defb707350aef8fa2e74d86efb50172c611e9e
 }
 
 .appbar {
@@ -29,7 +33,11 @@ button{
         display: flex;
         flex-direction: column;
         gap: 1.5rem;
+<<<<<<< HEAD
         width: 55%;
+=======
+        width: 30%;
+>>>>>>> b6defb707350aef8fa2e74d86efb50172c611e9e
 
         input,
         textarea {
@@ -44,11 +52,19 @@ button{
             font-size: 20px;
         }
 
+<<<<<<< HEAD
         textarea {
             height: 80px;
         }
 
         label {
+=======
+        textarea{
+            height: 80px;
+        }
+
+        label{
+>>>>>>> b6defb707350aef8fa2e74d86efb50172c611e9e
             font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
             font-weight: 700;
             color: #DABB21;
@@ -78,6 +94,7 @@ button{
             outline: none;
         }
 
+<<<<<<< HEAD
         .order-date {
             display: flex;
             align-items: center;
@@ -129,6 +146,10 @@ button{
                 width: 150px;
                 border-radius: 0;
             }
+=======
+        .order-date{
+            
+>>>>>>> b6defb707350aef8fa2e74d86efb50172c611e9e
         }
 
         .buttons {
@@ -141,7 +162,11 @@ button{
                 height: 40px;
                 border-radius: 100px;
                 border: none;
+<<<<<<< HEAD
                 font-weight: 500;
+=======
+                cursor: pointer;
+>>>>>>> b6defb707350aef8fa2e74d86efb50172c611e9e
             }
 
             .createBtn {
