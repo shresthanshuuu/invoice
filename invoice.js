@@ -67,3 +67,4 @@ function setData() {
 }
 
 setData();
+// localStorage.removeItem("invoiceData");

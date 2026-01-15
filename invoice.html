@@ -10,63 +10,71 @@
 </head>
 
 <body>
-    <div class="header">
-        <div class="left">
-            <img src="logoDark.png" alt="logo">
-        </div>
-        <div class="right">
-            <h1>Invoice</h1>
-        </div>
-    </div>
+    <div class="invoice">
+        <div class="card">
+            <div class="header">
+                <div class="left">
+                    <img src="logoDark.png" alt="logo">
+                </div>
+                <div class="right">
+                    <h1>Invoice</h1>
+                </div>
+            </div>
 
-    <div class="details">
-        <div id="customerName">
-            <p>Bill To: </p>
-        </div>
-        <div id="customerAddress">
-            <pre>Address: </pre>
-        </div>
-        <div id="phoneNumber">
-            <p>Phone Number: </p>
-        </div>
-        <div id="payMethod">
-            <p>Payment Method: </p>
-        </div>
-    </div>
+            <div class="details">
+                <div id="customerName">
+                    <p>Bill To: </p>
+                </div>
+                <div id="customerAddress">
+                    <pre>Address: </pre>
+                </div>
+                <div id="phoneNumber">
+                    <p>Phone Number: +91 </p>
+                </div>
+                <div id="payMethod">
+                    <p>Payment Method: </p>
+                </div>
+            </div>
 
-    <div class="items">
-        <table class="items-table" id="table">
-            <thead>
-                <tr>
-                    <th>Item Descripiton</th>
-                    <th>Price</th>
-                    <th>Quantity</th>
-                    <th>Total Price</th>
-                </tr>
-            </thead>
-            <tbody id="table-body">
-            </tbody>
-        </table>
+            <div class="items">
+                <table class="items-table" id="table">
+                    <thead>
+                        <tr>
+                            <th>Item Descripiton</th>
+                            <th>Price</th>
+                            <th>Quantity</th>
+                            <th>Total Price</th>
+                        </tr>
+                    </thead>
+                    <tbody id="table-body">
+                    </tbody>
+                </table>
 
-        <div class="totalPrice">
-            <div class="pricebox" id="totalPrice">
-                <p>TOTAL: </p>
+                <div class="totalPrice">
+                    <div class="pricebox" id="totalPrice">
+                        <p>TOTAL: </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dates">
+                <div id="orderDate">
+                    <p>Order Date: </p>
+                </div>
+                <div id="deliveryDate">
+                    <p>Delivery Date: </p>
+                </div>
+            </div>
+
+            <div class="footer">
+                <h1>Thank You</h1>
+                <div class="decor"></div>
             </div>
         </div>
     </div>
-
-    <div class="dates">
-        <div id="orderDate">
-            <p>Order Date: </p>
-        </div>
-        <div id="deliveryDate">
-            <p>Delivery Date: </p>
-        </div>
-    </div>
-
-    <div class="footer">
-        <h1>Thank You</h1>
-        <div class="decor"></div>
+    <div class="buttons">
+        <button class="save">Save</button>
+        <button class="back">Back</button>
     </div>
 </body>
 <script src="invoice.js"></script>

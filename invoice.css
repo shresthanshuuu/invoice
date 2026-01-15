@@ -2,169 +2,177 @@
 
 body {
     display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    /* position: relative; */
     margin: 0;
     padding: 0;
     background-color: #191919;
 }
 
 
-.header {
+.invoice {
     display: flex;
-    justify-content: space-between;
-    /* margin-bottom: 130px; */
-
-    .left {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        height: 170px;
-        width: 260px;
-
-        img {
-            width: 150px;
-        }
-    }
-
-    .right {
-        width: 50%;
-        height: 80px;
-        background-image: linear-gradient(to right, #ffe97e, #DABB21);
-
-        h1 {
-            margin: 0;
-            font-family: "Poppins";
-            margin-left: 80px;
-            font-size: 50px;
-            color: #191919;
-        }
-    }
-}
-
-
-.details {
-    padding: 70px 100px;
-
-    p,
-    pre {
-        margin: 5px;
-        font-family: "Poppins";
-        font-size: 20px;
-        font-weight: 500;
-        color: antiquewhite;
-    }
-}
-
-.items {
-    display: flex;
-    flex-direction: column;
+    justify-content: center;
     align-items: center;
-    gap: 2rem;
+    width: 70%;
+    height: 100vh;
+    /* margin: 50px 0; */
 
-    .items-table {
-        width: 70%;
-        border-collapse: collapse;
-        font-family: "Poppins";
-        font-size: 14px;
+    .card {
+        width: 50%;
+        background-color: #212121;
+        border-radius: 20px;
+        border: 2px solid #FFFFFF3D;
+        overflow: hidden;
+    }
 
-        thead {
-            background-color: #DABB21;
+    .header {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 20px;
+
+        .left {
+            margin-top: 30px;
+            margin-left: 30px;
+
+            img {
+                width: 60px;
+            }
         }
 
-        tbody {
-            background-color: #353535;
+        .right {
+            width: 50%;
+            height: 50px;
+            background-image: linear-gradient(to right, #ffe97e, #DABB21);
+            text-align: center;
 
-            td {
-                color: aliceblue;
-                font-size: 17px;
+            h1 {
+                margin: 0;
+                font-family: "Poppins";
+                margin-top: 5px;
+                font-size: 26px;
+                color: #191919;
             }
         }
     }
 
-    /* Column widths */
-    .items-table th:nth-child(1),
-    .items-table td:nth-child(1) {
-        width: 55%;
-        /* widest column */
-    }
 
-    .items-table th:nth-child(2),
-    .items-table td:nth-child(2),
-    .items-table th:nth-child(3),
-    .items-table td:nth-child(3),
-    .items-table th:nth-child(4),
-    .items-table td:nth-child(4) {
-        width: 15%;
-    }
-
-    /* Header styling */
-    .items-table thead th {
-        text-align: center;
-        padding: 10px;
-        font-weight: 600;
-        border: none;
-    }
-
-    /* Body cell styling */
-    .items-table tbody td {
-        padding: 10px;
-        vertical-align: top;
-    }
-
-    /* Vertical dividers ONLY for body cells */
-    .items-table tbody td:not(:last-child) {
-        border-right: 2px solid #DABB21;
-    }
-
-
-    .totalPrice {
-        width: 70%;
-        display: flex;
-        justify-content: end;
-
-        .pricebox {
+    .details {
+        padding: 10px 25px;
+        margin-bottom: 15px;
+        p,
+        pre {
+            margin: 5px;
             font-family: "Poppins";
-            width: 35%;
-            padding-left: 20px;
-            background-color: #DABB21D6;
-            border-radius: 10px;
+            font-size: 11px;
+            font-weight: 500;
+            color: antiquewhite;
         }
     }
-}
+
+    .items {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+
+        .items-table {
+            width: 80%;
+            border-collapse: collapse;
+            font-family: "Poppins";
+            font-size: 10px;
+
+            thead {
+                background-color: #DABB21;
+            }
+
+            tbody {
+                background-color: #353535;
+
+                td {
+                    color: aliceblue;
+                    font-size: 8px;
+                }
+            }
+        }
+
+        .items-table th:nth-child(1),
+        .items-table td:nth-child(1) {
+            width: 55%;
+        }
+
+        .items-table th:nth-child(2),
+        .items-table td:nth-child(2),
+        .items-table th:nth-child(3),
+        .items-table td:nth-child(3),
+        .items-table th:nth-child(4),
+        .items-table td:nth-child(4) {
+            width: 15%;
+        }
+
+        .items-table thead th {
+            text-align: center;
+            padding: 10px;
+            font-weight: 600;
+            border: none;
+        }
+
+        .items-table tbody td {
+            padding: 10px;
+            vertical-align: top;
+        }
+
+        .items-table tbody td:not(:last-child) {
+            border-right: 2px solid #DABB21;
+        }
 
 
-.dates {
-    display: flex;
-    flex-direction: column;
-    padding: 40px 100px;
-    font-family: "Poppins";
-    font-size: 18px;
-    color: #DABB21;
-    font-weight: 700;
+        .totalPrice {
+            width: 80%;
+            display: flex;
+            justify-content: end;
 
-    p{
-        margin: 9px;
+            .pricebox {
+                font-family: "Poppins";
+                font-weight: 500;
+                font-size: 12px;
+                letter-spacing: 1px;
+                width: 35%;
+                padding-left: 20px;
+                background-color: #DABB21D6;
+                border-radius: 10px;
+            }
+        }
     }
-}
 
 
-.footer{
-    /* padding-top: 10px; */
-
-    h1{
-        margin-left: 80px;
-        font-size: 45px;
-        margin-top: 20px;
-        margin-bottom: 20px;
+    .dates {
+        display: flex;
+        flex-direction: column;
+        padding: 20px 40px;
         font-family: "Poppins";
+        font-size: 10px;
         color: #DABB21;
+        font-weight: 700;
+
+        p {
+            margin: 9px;
+        }
     }
 
-    .decor{
-        width: 55%;
-        height: 80px;
-        background-image: linear-gradient(to right, #ffe97e, #DABB21);
+
+    .footer {
+        h1 {
+            margin-left: 80px;
+            font-size: 26px;
+            margin-top: 20px;
+            margin-bottom: 15px;
+            font-family: "Poppins";
+            color: #DABB21;
+        }
+
+        .decor {
+            width: 55%;
+            height: 45px;
+            background-image: linear-gradient(to right, #ffe97e, #DABB21);
+        }
     }
 }
